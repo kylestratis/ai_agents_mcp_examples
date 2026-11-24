@@ -1,5 +1,7 @@
 # Overview
 
+Companion code for [AI Agents with MCP](https://kylestratis.com/books/ai-agents-mcp/) (O'Reilly). The book page has buy links and a signup for notes on what has changed in MCP since the book went to print.
+
 Welcome to the code repo for AI Agents with MCP. For each chapter, you'll find several files. These are meant to correspond to each code example in the appropriate chapter. These generally build off of each other, and culminate in the final file, which is the full chapter example.
 
 # Installation
